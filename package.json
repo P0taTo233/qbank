@@ -1,0 +1,20 @@
+{
+  "name": "qbank",
+  "version": "1.0.0",
+  "description": "Question Bank",
+  "homepage": "https://github.com/P0taTo233/qbank#readme",
+  "bugs": {
+    "url": "https://github.com/P0taTo233/qbank/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/P0taTo233/qbank.git"
+  },
+  "license": "MIT",
+  "author": "P0taTo",
+  "type": "commonjs",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
